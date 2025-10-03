@@ -1,2 +1,2 @@
 # Mi-primer-repositorio
-Repositorio creado en la materia de Cultura Digital 1
+Hola soy Eithan este es mi primer Repositorio de GitHub creado para materia de Cultura Digital 1
